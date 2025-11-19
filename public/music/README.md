@@ -15,8 +15,13 @@ Place your audio files (.mp3 format recommended) in this directory (`/public/mus
 The website is currently configured to load these tracks:
 
 1. `Lazzat music a world of flavor by usama.mp3` - A World of Flavor
-2. `Lazzat music a world of flavor 01 by usama.mp3` - A World of Flavor (Heatwave Mix)  
+2. `Lazzat music a world of flavor 01 by usama.mp3` - A World of Flavor (Heatwave Mix)
 3. `Lazzat music-taste-the-world by usama.mp3` - Taste the World
+4. `Lazzat Only Music theam by Usama.mp3` - Only Music Theme
+5. `lazzat girl-music-a-world-woven-bright by usama.mp3` - Girl Woven Bright
+6. `lazzat-music-a-world-woven-bright 001.mp3` - Woven Bright 001
+7. `Lazzat-music-a-taste-beyond-compare by usama.mp3` - Taste Beyond Compare
+8. `lazzat-music-a-world-in-every-bite bu usama.mp3` - World in Every Bite
 
 ## ➕ Adding New Tracks
 

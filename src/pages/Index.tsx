@@ -8,6 +8,12 @@ import Navigation from "@/components/Navigation";
 import track1 from "@/assets/track-1.jpg";
 import track2 from "@/assets/track-2.jpg";
 import track3 from "@/assets/track-3.jpg";
+import track4 from "@/assets/track-4.jpg";
+import coverAbs from "@/assets/lazzat-abs-image-1.jpg";
+import coverGirl from "@/assets/lazzat-girl-woven-bright.jpg";
+import coverImage2 from "@/assets/lazzat-image-2.jpg";
+import coverImage3 from "@/assets/lazzat-image-3.jpg";
+import coverWoven from "@/assets/lazzat-woven-bright-001.jpg";
 
 // Live tracks stored in /public/music/
 const tracks = [
@@ -34,6 +40,46 @@ const tracks = [
     src: "/music/Lazzat music-taste-the-world by usama.mp3",
     publisher: "Usama",
     image: track3,
+  },
+  {
+    id: 4,
+    title: "Only Music Theme",
+    description: "A cinematic theme tailored exclusively for Lazzat lounges.",
+    src: "/music/Lazzat Only Music theam by Usama.mp3",
+    publisher: "Usama",
+    image: track4,
+  },
+  {
+    id: 5,
+    title: "Girl Woven Bright",
+    description: "Dreamy textures inspired by woven light and city nights.",
+    src: "/music/lazzat girl-music-a-world-woven-bright by usama.mp3",
+    publisher: "Usama",
+    image: coverGirl,
+  },
+  {
+    id: 6,
+    title: "Woven Bright 001",
+    description: "An instrumental journey through ember-lit soundscapes.",
+    src: "/music/lazzat-music-a-world-woven-bright 001.mp3",
+    publisher: "Usama",
+    image: coverWoven,
+  },
+  {
+    id: 7,
+    title: "Taste Beyond Compare",
+    description: "Luxurious pads and rhythms that echo signature dishes.",
+    src: "/music/Lazzat-music-a-taste-beyond-compare by usama.mp3",
+    publisher: "Usama",
+    image: coverImage2,
+  },
+  {
+    id: 8,
+    title: "World in Every Bite",
+    description: "A globe-trotting beat celebrating flavor in every bite.",
+    src: "/music/lazzat-music-a-world-in-every-bite bu usama.mp3",
+    publisher: "Usama",
+    image: coverImage3,
   },
 ];
 

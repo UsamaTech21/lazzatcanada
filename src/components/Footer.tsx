@@ -20,14 +20,18 @@ const Footer = () => {
           {/* Social Links */}
           <div className="flex items-center gap-4">
             <a
-              href="#"
+              href="https://www.instagram.com/lazzat.ca/"
+              target="_blank"
+              rel="noreferrer"
               className="w-10 h-10 rounded-full bg-muted hover:bg-primary/20 flex items-center justify-center transition-all hover:scale-110"
               aria-label="Instagram"
             >
               <Instagram className="h-5 w-5 text-muted-foreground hover:text-primary transition-colors" />
             </a>
             <a
-              href="#"
+              href="https://www.facebook.com/lazzat.ca/"
+              target="_blank"
+              rel="noreferrer"
               className="w-10 h-10 rounded-full bg-muted hover:bg-primary/20 flex items-center justify-center transition-all hover:scale-110"
               aria-label="Facebook"
             >
